@@ -43,7 +43,7 @@ install.packages("toxEval")
 
 Regularly, it is a good idea to update *ALL* your packages in R. If using RStudio, this is quite easy, there's an Update button in the "Packages" tab. This checks CRAN and GRAN for updates. It is a good idea to click this update regularly.
 
-![update](images/update.png)
+![](https://github.com/USGS-R/toxEval/blob/master/images/update.png)
 
 ## Run toxEval
 
